@@ -1,0 +1,15 @@
+[project]
+name = "page-mirror"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "bs4>=0.0.2",
+    "chromadb>=1.5.9",
+    "langchain-chroma>=1.1.0",
+    "langchain-groq>=1.1.2",
+    "langchain-huggingface>=1.2.2",
+    "pypdf",
+    "sentence-transformers>=5.5.1",
+]
